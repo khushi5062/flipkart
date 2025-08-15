@@ -1,0 +1,61 @@
+.container{
+    display:flex;
+    justify-content: space-between;
+    padding-right: 60px;
+    font-size: 24px;
+    font-style: normal;
+    background-color: white;
+
+    
+}
+.searchbar{
+    height: 30px;
+    width: 800px;
+    margin-left: 50px;
+}
+.button{
+    margin-left:12px ;
+    height: 20px;
+    width: 50px;
+}
+.container2{
+    display: flex;
+    justify-content: space-between;
+    margin: 5px;
+    background-color: white;
+    padding: 10px;
+
+}
+*{
+    margin: 0;
+ 
+
+}
+.slider{
+    width: 100%;
+    margin: 5px;
+
+}
+.container3{
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+}
+.topic{
+    background-color: white;
+    width: 100%;
+    padding: 10px;
+}
+.pic{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 12px;
+
+}
+.pic img{
+    height: 70px;
+    width: 70px;
+    
+
+}
